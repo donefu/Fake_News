@@ -30,16 +30,7 @@ This project focuses on building a practical ML system, not just a model-trainin
 
 > Note: The fact-check UI shows full claim-level verification when `GEMINI_API_KEY` is set in `.env`. Without a key, the classifier still runs and returns a warning that the Gemini step was skipped.
 
-## Quick Start
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/vinhnh11/Fake_news.git
-cd Fake_new
-```
-
-### 2. Create the environment file
+### Create the environment file
 
 Windows PowerShell:
 
